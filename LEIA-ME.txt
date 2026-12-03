@@ -1,0 +1,16 @@
+JOSÉ AMARANTE — PORTFÓLIO
+
+ARQUIVOS
+- index.html: estrutura do site
+- style.css: identidade visual e responsividade
+- script.js: filtros, lightbox, menu e links de contato
+
+ANTES DE PUBLICAR
+1. Abra script.js e preencha CONFIG.whatsapp com o número no formato internacional, somente números.
+2. Preencha CONFIG.instagram com o link real do perfil.
+3. Troque os textos provisórios da seção Sobre pelas informações confirmadas do profissional.
+4. Substitua as fotografias demonstrativas pelas imagens autorizadas do fotógrafo. As imagens atuais são carregadas de URLs externas do Unsplash.
+5. Revise os textos e teste os links em celular e computador.
+
+O site é estático: não possui backend, banco de dados ou painel administrativo.
+Para visualizar, abra index.html em um navegador. Para publicar, envie os quatro arquivos para uma hospedagem estática.
